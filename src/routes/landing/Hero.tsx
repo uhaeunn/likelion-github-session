@@ -9,7 +9,7 @@ export function Hero() {
         className="absolute inset-1 -z-10"
         style={{
           background:
-            'radial-gradient(70% 50% at 50% 30%, color-mix(in oklab, var(--color-brand) 20%, transparent), transparent 70%)',
+            'radial-gradient(70% 50% at 50% 10%, color-mix(in oklab, var(--color-brand) 20%, transparent), transparent 30%)',
         }}
       />
       <div className="mx-auto max-w-6xl px-6 py-32 text-center">
