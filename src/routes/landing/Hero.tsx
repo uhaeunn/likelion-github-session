@@ -21,7 +21,7 @@ export function Hero() {
         </p>
         <a
           href="#about"
-          className="mt-10 inline-flex items-center rounded-full bg-[color:var(--color-muted)] px-6 py-3 font-medium text-black transition hover:scale-[1.02]"
+          className="mt-9 inline-flex items-center rounded-full bg-[color:var(--color-muted)] px-6 py-3 font-medium text-black transition hover:scale-[1.02]"
         >
           {HERO_CTA} →
         </a>
